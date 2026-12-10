@@ -38,6 +38,21 @@ I focus on maintainable software, secure APIs, automated testing and reliable de
 
 Master's-level qualification in Information Systems — Isitech, 2020.
 
+## Featured project
+
+### [Student Studio — Java / Angular full-stack portfolio](https://github.com/Prince-Davy/Unit-Test-and-Integration-Test)
+
+A personal, AI-assisted demonstration of a secure student directory using Java 21, Spring Boot 4, Angular 21, PostgreSQL and Keycloak.
+
+- Ports and adapters, REST APIs and OpenAPI
+- OAuth2 / OIDC with PKCE and reader/editor permissions
+- Docker Compose and GitHub Actions
+- Verified on the feature branch: 23 backend tests and 2 Playwright browser tests passed, including PostgreSQL Testcontainers and authenticated browser workflows.
+
+[View source and local setup](https://github.com/Prince-Davy/Unit-Test-and-Integration-Test) · [Verified CI run](https://github.com/Prince-Davy/Unit-Test-and-Integration-Test/actions/runs/48523531719)
+
+This is a local synthetic-data demonstration, not a production deployment or client deliverable.
+
 ## Portfolio
 
 I am curating my personal repositories into a focused portfolio of full-stack applications, testing examples and delivery pipelines. Learning exercises and work in progress are identified as such; they are separate from my professional experience.
